@@ -1,1 +1,2 @@
 * [Metadata 1.4 Description](https://github.com/OpenEnergyPlatform/metadata/wiki/Metadata-Description)
+* [Metadata 1.5 Suggestions](https://github.com/OpenEnergyPlatform/metadata/wiki/Suggestions-for-Metadata-v1.5)
