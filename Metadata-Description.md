@@ -38,7 +38,7 @@ This pages describes the OEP Metadata version 1.4.0 You can have a look at an em
 | 11.2 | description | Free text description of the data set. | Scientific climate change report by the UN |
 | 11.3 | path | URL to original source | https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_full.pdf |
 | 11.4 | licenses | List of Objects. Each object has all name-value-pairs. The license(s) under which the source is provided. | |
-| 11.4.1 | name | SPDX identifier | ODbL-1.0 |
+| 11.4.1 | name | [SPDX](https://spdx.org/licenses/) identifier | ODbL-1.0 |
 | 11.4.2 | title | Official (human readable) title | Open Data Commons Open Database License 1.0 |
 | 11.4.3 | path | A link to the license | https://opendatacommons.org/licenses/odbl/1-0/index.html |
 | 11.4.4 | instruction | short description of rights and restrictions |  You are free to share and change, but you must attribute, and share derivations under the same license. |
