@@ -1,5 +1,9 @@
 # Collect Suggestions for the next Metadata version
 
+* Connection of "unit" in oemetadata and a column with units in a parameter collection
+* Connection of "sources" in oemetadata and a rows in a parameter collection
+
+
 ## Literaturhinweise
 * Frank Kramer - Ein allgemeiner Ansatz zur Metadatenverwaltung 
 * #27 tries to solve the sources
