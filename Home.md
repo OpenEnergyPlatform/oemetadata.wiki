@@ -1,2 +1,3 @@
+Please see the [Metadata "latest" Description](https://github.com/OpenEnergyPlatform/oemetadata/blob/develop/metadata/latest/metadata_key_description.md) which contains the most recent changes.
 * [Metadata 1.4 Description](https://github.com/OpenEnergyPlatform/metadata/wiki/Metadata-Description)
 * [Metadata 1.5 Suggestions](https://github.com/OpenEnergyPlatform/metadata/wiki/Metadata-1.5-Suggestions)
